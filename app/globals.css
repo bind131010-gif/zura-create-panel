@@ -1,0 +1,4 @@
+@import "tailwindcss";
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#080d18;color:#e8eefb;font-family:Arial,Helvetica,sans-serif}
+.panel{background:linear-gradient(145deg,#111c31,#0d1423);border:1px solid #24334d;border-radius:18px}
+.muted{color:#91a2bd}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:10px;padding:11px 16px;background:#2563eb;color:white;font-weight:700}.btn:hover{background:#1d4ed8}
